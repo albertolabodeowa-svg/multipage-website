@@ -1,0 +1,70 @@
+No wahala 😅 That’s why e no dey show.
+
+Your repo only get HTML files. We need to create `style.css` now.
+
+### *DO THIS NOW - 30 SECONDS*
+
+*Step 1: Create the CSS file on GitHub*
+1.  Go to: https://github.com/albertolabodeowa-svg/multipage-website
+2.  Click `Add file` → `Create new file`
+3.  Name it: `style.css` ← must be exactly like this
+
+*Step 2: Paste the Dark Blue + Red Tech CSS*
+Copy everything below and paste inside:
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { 
+  font-family: 'Segoe UI', sans-serif; 
+  background: #020b1a; /* dark navy */
+  color: #d0e7ff; 
+  background-image: radial-gradient(#0055ff20 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+header { 
+  background: #010a18; 
+  border-bottom: 2px solid #0055ff; 
+  padding: 15px 50px; 
+  box-shadow: 0 0 25px #0055ff50;
+}
+
+nav { display: flex; justify-content: space-between; align-items: center; }
+nav h2 { color: #00aaff; text-shadow: 0 0 12px #00aaff; font-size: 26px; }
+nav ul { list-style: none; display: flex; gap: 25px; }
+nav a { color: #b0d4ff; text-decoration: none; font-weight: 600; }
+nav a:hover { color: #ff0033; text-shadow: 0 0 10px #ff0033; }
+
+.hero { text-align: center; padding: 140px 20px; }
+.hero h1 { 
+  font-size: 56px; 
+  background: linear-gradient(90deg, #00aaff, #ff0033);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.btn { 
+  display: inline-block; margin-top: 25px; padding: 15px 35px; 
+  border: 2px solid #00aaff; color: #00aaff; text-decoration: none; 
+  border-radius: 8px; font-weight: bold;
+}
+.btn:hover { 
+  background: linear-gradient(90deg, #0055ff, #ff0033); 
+  color: #fff; border-color: #ff0033;
+  box-shadow: 0 0 30px #ff0033; 
+}
+
+.features { display: flex; justify-content: center; gap: 30px; padding: 80px 50px; }
+.card { 
+  background: #051428; border: 1px solid #0055ff50; 
+  padding: 30px; border-radius: 12px; width: 320px; 
+}
+.card:hover { border-color: #ff0033; box-shadow: 0 0 25px #ff003350; }
+*Step 3: Save it*  
+Scroll down → Write commit message: `Add dark blue red CSS` → Click `Commit new file`
+
+*Step 4:* Wait 2 mins → Go to https://albertolabodeowa-svg.github.io/multipage-website/ → `Ctrl + Shift + R`
+
+Your site go turn dark blue immediately 🔥
+
+---
+
+Tell me when you don create am. If you get stuck on any step screenshot am make I guide you 👇
